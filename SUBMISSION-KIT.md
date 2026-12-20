@@ -1,6 +1,6 @@
 # AgentVault Pay — Submission Kit (BNB Chain Privacy Hackathon · Zama FHE Track)
 
-> **Status:** Drafts prepared locally. **Nothing has been posted to X, pushed to a public repo, or submitted on HackQuest.** All external publishing actions await explicit user approval.
+> **Status:** Public repo and live GitHub Pages demo are online; `AgentVaultPay` is deployed on BSC Testnet. The X launch thread and HackQuest submission are still drafts and have not been posted or submitted.
 
 ---
 
@@ -45,14 +45,16 @@ Autonomous AI agents are increasingly delegated on-chain funds to pay for APIs, 
 ### Links (Fill after Milestone 2 Final Approval)
 - **GitHub Repository:** https://github.com/kentsmallt/agentvault-pay
 - **Live Web Demo URL:** https://kentsmallt.github.io/agentvault-pay/
-- **BSC Testnet Contract Address:** `<TBD after tBNB deploy>`
-- **Demo Tx Hashes:** `<TBD after scripts/demo-bsc-testnet.ts --network bscTestnet>`
-- **Pitch Video (3 min):** `<TBD>`
-- **X Launch Thread:** `<TBD after user approves X post>`
+- **BSC Testnet Contract Address:** [`0xb058fc83eb3e160ccfb5e0980abdcbeadb277800`](https://testnet.bscscan.com/address/0xb058fc83eb3e160ccfb5e0980abdcbeadb277800) (chainId 97, block 149524195)
+- **Deployment Tx:** [`0xf585a9910e89e0bab25774f398144cf99cd21769fe507640610503d3e9f0e5a5`](https://testnet.bscscan.com/tx/0xf585a9910e89e0bab25774f398144cf99cd21769fe507640610503d3e9f0e5a5)
+- **Live On-Chain Write Tx** (`setMerchantAllowed`): [`0x93cc972b6ee08d47439032371ad213ca3dd0c8ef286d71fd98cbd6a910ec5ebe`](https://testnet.bscscan.com/tx/0x93cc972b6ee08d47439032371ad213ca3dd0c8ef286d71fd98cbd6a910ec5ebe)
+- **Encrypted E2E Flow:** verified on local FHEVM (6/6 tests + demo script on chainId 31337); encrypted deposit/payment txs not yet submitted on BSC Testnet because the Hardhat FHEVM plugin's encryption client supports development networks only.
+- **Pitch Video:** 100-second 1080p pitch video rendered locally (attach at submission)
+- **X Launch Thread:** drafted below (not yet posted)
 
 ---
 
-## 2. X Launch Thread Draft (DO NOT POST WITHOUT USER APPROVAL)
+## 2. X Launch Thread Draft (not yet posted)
 
 > Required by Zama track: thread or article on X tagging `@zama` and `@BNBCHAIN` with `#ZamaDeveloperProgram`.
 
@@ -87,10 +89,10 @@ Built on `@fhevm/solidity ^0.14.9` with `ZamaMultiChainConfig` (native BSC Testn
 - 4-role interactive web demo (Owner / Agent / Merchant & Auditor / Public Observer)
 
 **Tweet 5/5 (CTA):**
-Try the interactive 4-role FHE demo & inspect the open-source contracts:
+Try the interactive 4-role FHE demo, inspect the open-source contracts & view the live BSC Testnet deployment:
 - Live Demo: https://kentsmallt.github.io/agentvault-pay/
 - GitHub: https://github.com/kentsmallt/agentvault-pay
-- BSC Testnet Contract: `<BSCSCAN_URL>`
+- BSC Testnet Contract: https://testnet.bscscan.com/address/0xb058fc83eb3e160ccfb5e0980abdcbeadb277800
 
 Built for the @BNBCHAIN Privacy Hackathon — @zama Season 6 Track. #ZamaDeveloperProgram
 

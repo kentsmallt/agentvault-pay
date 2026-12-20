@@ -82,7 +82,21 @@ npm test
 npm run build:ts
 ```
 
-### Deploy to BSC Testnet (Milestone 2)
+## Live BSC Testnet Deployment (chainId 97)
+
+| Item | Value |
+| --- | --- |
+| **AgentVaultPay contract** | [`0xb058fc83eb3e160ccfb5e0980abdcbeadb277800`](https://testnet.bscscan.com/address/0xb058fc83eb3e160ccfb5e0980abdcbeadb277800) |
+| **Deployment tx** | [`0xf585a9910e89e0bab25774f398144cf99cd21769fe507640610503d3e9f0e5a5`](https://testnet.bscscan.com/tx/0xf585a9910e89e0bab25774f398144cf99cd21769fe507640610503d3e9f0e5a5) — block `149524195`, status success, gas used `1,919,051` |
+| **Live write tx** `setMerchantAllowed(deployer, true)` | [`0x93cc972b6ee08d47439032371ad213ca3dd0c8ef286d71fd98cbd6a910ec5ebe`](https://testnet.bscscan.com/tx/0x93cc972b6ee08d47439032371ad213ca3dd0c8ef286d71fd98cbd6a910ec5ebe) — block `149524307`, status success |
+| **Deployer / owner / auditor** | `0xB57Ec9eA15511C98cdec1bb2bD0496Da50ecD27a` |
+| **Live web demo** | https://kentsmallt.github.io/agentvault-pay/ (BSC Testnet Wallet mode is pre-filled with the live address) |
+
+Verified live via `eth_getCode` on `https://data-seed-prebsc-1-s1.bnbchain.org:8545` (7,367-byte runtime code, matching the compiled artifact) and on-chain reads: `owner()` / `auditor()` = deployer, `paused()` = `false`, `confidentialProtocolId()` = `10001` (Zama testnet protocol), `receiptCount()` = `0`, and `getVaultBalance()` returns the encrypted ciphertext handle `0x93958cc9ba27b6072339fca2d08578c5d9bcda6c69ff00000000000000610500`.
+
+> **Scope note:** the contract is deployed and live on BSC Testnet, and its constructor executed against the real Zama BSC Testnet coprocessor/ACL contracts. The encrypted end-to-end flow (deposit → configureAgent → payMerchant → auditor decryption) is verified on the local FHEVM mock (`npm test`, `scripts/demo-bsc-testnet.ts` on chainId 31337). `@fhevm/hardhat-plugin-v3` does not yet provide its encryption client on `bscTestnet` ("only development networks are supported yet"), so the encrypted deposit/payment transactions have not been submitted on BSC Testnet.
+
+### Deploy to BSC Testnet
 Copy `.env.example` and configure Hardhat keystore / config variables (`BSC_TESTNET_RPC_URL`, `BSC_TESTNET_PRIVATE_KEY`, `BSCSCAN_API_KEY`), then run:
 
 ```bash
@@ -98,6 +112,8 @@ npm run deploy:bscTestnet
 - `ignition/modules/AgentVaultPay.ts` — Hardhat Ignition deployment module
 - `hardhat.config.ts` — Hardhat v3 + `@fhevm/hardhat-plugin-v3` config with `bscTestnet` (chainId 97)
 - `PROGRESS.md` — Milestone tracker & roadmap to submission
+- `scripts/demo-bsc-testnet.ts` — End-to-end deploy + confidential flow script (runs fully on local FHEVM; on `bscTestnet` it deploys the contract)
+- `frontend/` — 4-role Vite + React web demo with BSC Testnet wallet mode
 
 ---
 

@@ -31,6 +31,7 @@ import {
 import {
   connectInjectedWallet,
   DEFAULT_VAULT_ADDRESS,
+  DEPLOYED_BSC_TESTNET_VAULT,
   readLiveBscTestnetVault,
   ZAMA_BSC_TESTNET_CONTRACTS,
   type LiveVaultSnapshot,
@@ -1219,8 +1220,17 @@ export default function App() {
 
           <p className="muted">
             Wired directly to the compiled <code>AgentVaultPay</code> ABI and Zama FHEVM BSC Testnet coprocessor stack.
-            Enter a deployed BSC Testnet contract address (or set <code>VITE_VAULT_ADDRESS</code>) to inspect live
-            on-chain ciphertext handles.
+            Pre-filled with our live BSC Testnet <code>AgentVaultPay</code> deployment{' '}
+            <a
+              href={`https://testnet.bscscan.com/address/${DEPLOYED_BSC_TESTNET_VAULT}`}
+              target="_blank"
+              rel="noreferrer"
+              className="mono"
+            >
+              {DEPLOYED_BSC_TESTNET_VAULT}
+            </a>{' '}
+            — click <strong>Inspect Live Contract</strong> to read the real on-chain owner, auditor, and encrypted
+            vault-balance ciphertext handle.
           </p>
 
           <div className="stat-grid">

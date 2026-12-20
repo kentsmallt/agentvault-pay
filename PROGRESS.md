@@ -28,3 +28,12 @@
 2. Push clean public GitHub repo + deploy `frontend/dist` to free static hosting (GitHub Pages / Vercel).
 3. Record 90–120s pitch video using the live demo + testnet proof.
 4. User approves X launch thread (`@zama`, `@BNBCHAIN`, `#ZamaDeveloperProgram`) and HackQuest registration/submission.
+
+---
+
+## Milestone 3 — BSC Testnet Go-Live (PARTIAL — CONTRACT LIVE)
+**Updated:** 2026-12-20 (Taipei)
+- `AgentVaultPay` deployed to BSC Testnet: `0xb058fc83eb3e160ccfb5e0980abdcbeadb277800` (deploy tx `0xf585a9910e89e0bab25774f398144cf99cd21769fe507640610503d3e9f0e5a5`, block 149524195)
+- Live write `setMerchantAllowed` confirmed: `0x93cc972b6ee08d47439032371ad213ca3dd0c8ef286d71fd98cbd6a910ec5ebe` (block 149524307)
+- Public repo https://github.com/kentsmallt/agentvault-pay and GitHub Pages demo https://kentsmallt.github.io/agentvault-pay/ updated with the live address
+- Pending: encrypted E2E txs on BSC Testnet (needs a relayer-SDK encryption path outside the Hardhat plugin), X thread, HackQuest submission

@@ -5,7 +5,9 @@ import { AGENT_VAULT_PAY_ABI } from './abi';
 export const BSC_TESTNET_CHAIN_ID = 97;
 export const DEFAULT_BSC_TESTNET_RPC =
   import.meta.env.VITE_BSC_TESTNET_RPC || 'https://data-seed-prebsc-1-s1.bnbchain.org:8545';
-export const DEFAULT_VAULT_ADDRESS = import.meta.env.VITE_VAULT_ADDRESS || '';
+// Live AgentVaultPay deployment on BSC Testnet (chainId 97), deployed 2026-12-20.
+export const DEPLOYED_BSC_TESTNET_VAULT = '0xb058fc83eb3e160ccfb5e0980abdcbeadb277800';
+export const DEFAULT_VAULT_ADDRESS = import.meta.env.VITE_VAULT_ADDRESS || DEPLOYED_BSC_TESTNET_VAULT;
 
 export const ZAMA_BSC_TESTNET_CONTRACTS = {
   ACL: '0x9Adac873Ae2f737AF011f0778305Cff0B220ac36',
