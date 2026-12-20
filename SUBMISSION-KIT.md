@@ -43,8 +43,8 @@ Autonomous AI agents are increasingly delegated on-chain funds to pay for APIs, 
 - **Interactive Web Demo:** 4-role dashboard (Vault Owner, AI Agent, Merchant & Compliance Auditor, Public Chain Observer) with 1-Click Guided Walkthrough + BSC Testnet Wallet Connector.
 
 ### Links (Fill after Milestone 2 Final Approval)
-- **GitHub Repository:** `<TBD after user approves public repo push>`
-- **Live Web Demo URL:** `<TBD after static deploy to GitHub Pages / Vercel>`
+- **GitHub Repository:** https://github.com/kentsmallt/agentvault-pay
+- **Live Web Demo URL:** https://kentsmallt.github.io/agentvault-pay/
 - **BSC Testnet Contract Address:** `<TBD after tBNB deploy>`
 - **Demo Tx Hashes:** `<TBD after scripts/demo-bsc-testnet.ts --network bscTestnet>`
 - **Pitch Video (3 min):** `<TBD>`
@@ -88,8 +88,8 @@ Built on `@fhevm/solidity ^0.14.9` with `ZamaMultiChainConfig` (native BSC Testn
 
 **Tweet 5/5 (CTA):**
 Try the interactive 4-role FHE demo & inspect the open-source contracts:
-- Live Demo: `<DEMO_URL>`
-- GitHub: `<REPO_URL>`
+- Live Demo: https://kentsmallt.github.io/agentvault-pay/
+- GitHub: https://github.com/kentsmallt/agentvault-pay
 - BSC Testnet Contract: `<BSCSCAN_URL>`
 
 Built for the @BNBCHAIN Privacy Hackathon — @zama Season 6 Track. #ZamaDeveloperProgram
